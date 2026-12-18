@@ -1,0 +1,43 @@
+.preparing {
+  position: fixed;
+  z-index: 10;
+  inset: 0;
+  pointer-events: none;
+  display: grid;
+  place-items: center;
+  background: #140e0a url('./styles/chinar.svg') center calc(50% - 20px) / 56px auto no-repeat;
+  transition: opacity .24s;
+}
+.loading {
+  margin-top: 84px;
+  width: 132px;
+  height: 2px;
+  border: 0;
+  appearance: none;
+  background: #24170c;
+  color: #dfa760;
+}
+.loading::-webkit-progress-bar { background: transparent }
+.loading::-webkit-progress-value { background: #dfa760; transition: width .14s }
+.loading::-moz-progress-bar { background: #dfa760 }
+[data-ready] .preparing { opacity: 0 }
+.stills { position: fixed; inset: 0; pointer-events: none }
+.stills img {
+  position: absolute;
+  top: 49%;
+  left: 67%;
+  width: min(55vw, 94vh);
+  transform: translate(-50%,-50%);
+  opacity: 0;
+  transition: opacity .25s;
+  filter: drop-shadow(0 22px 20px #0009);
+}
+.stills .on-left { left: 33% }
+.stills .visible { opacity: 1 }
+@media (max-width:799px) {
+  .stills img, .stills .on-left {
+    width: min(87vw, 58svh);
+    left: 50%;
+    top: 34%;
+  }
+}

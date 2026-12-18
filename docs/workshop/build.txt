@@ -1,0 +1,25 @@
+
+> build
+> tsc --noEmit && vite build
+
+vite v7.3.8 building client environment for production...
+transforming...
+✓ 30 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/study.html                                             0.25 kB │ gzip:  0.20 kB
+dist/assets/chinar-B3bCJXEe.svg                             0.47 kB │ gzip:  0.32 kB
+dist/index.html                                             3.48 kB │ gzip:  1.51 kB
+dist/assets/dm-sans-license-RYU4oxf-.txt                    4.50 kB │ gzip:  2.01 kB
+dist/assets/cormorant-garamond-license-D7xK62ux.txt         4.50 kB │ gzip:  2.00 kB
+dist/assets/maps.worker-qmx3Z7_4.js                         6.71 kB
+dist/assets/dm-sans-400-normal-CW0RaeGs.woff2              14.20 kB
+dist/assets/cormorant-garamond-500-normal-BsRWmXhO.woff2   23.31 kB
+dist/assets/cormorant-garamond-500-italic-Y14P-dkT.woff2   23.92 kB
+dist/assets/index-BD7z4UzS.css                              8.31 kB │ gzip:  3.16 kB
+dist/assets/experience-BRwRdHE6.js                         26.83 kB │ gzip: 11.16 kB
+dist/assets/models-S16kGTMU.js                             46.06 kB │ gzip: 13.70 kB
+dist/assets/index-3UgB0BSs.js                             137.58 kB │ gzip: 52.93 kB
+dist/assets/three-core-BIWPzGz3.js                        201.94 kB │ gzip: 55.50 kB
+dist/assets/three-Csc8siD6.js                             321.39 kB │ gzip: 77.62 kB
+✓ built in 2.31s

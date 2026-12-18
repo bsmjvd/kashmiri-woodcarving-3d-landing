@@ -1,0 +1,17 @@
+{
+  "chrome": "158.0.8127.108",
+  "errors": [],
+  "screenshots": [],
+  "sound": "true",
+  "scroll": {
+    "gpu": "ANGLE (Intel, Intel(R) Graphics (0x00007DD1) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "max": 14400,
+    "finalY": 14400,
+    "durationMs": 6000,
+    "intervals": 360,
+    "fps": 60,
+    "worstIntervalMs": 17.099999999999454,
+    "p95IntervalMs": 16.899999999999636,
+    "longTasks": []
+  }
+}

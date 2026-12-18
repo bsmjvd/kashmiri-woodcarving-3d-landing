@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><link rel="icon" href="data:,">
+<title>Naqsh · material study</title>
+<style>
+body{color:linen;background:#1b1410;font:14px system-ui}
+canvas{width:100%;display:block;max-width:126vh;margin:auto}
+form{display:flex;flex-wrap:wrap;gap:1em;margin:1em}
+label{display:grid}
+</style>
+<form></form>
+<canvas></canvas>
+<script type="module">
+import * as T from 'three'
+import {createCarveMaterial,updateCarveMaterial} from '/src/gl/carveMaterial.ts'
+const canvas = document.querySelector('canvas')
+const renderer = new T.WebGLRenderer({canvas,antialias:true})
+renderer.setSize(1200,800,false)
+const scene = new T.Scene()
+const camera = new T.OrthographicCamera(-1.5,1.5,1,-1,.1,20)
+camera.position.z = 4
+function placeholder() {
+  const width=1200,height=800,pixels=new Uint8Array(width*height*4)
+  for (let i=0;i<width*height;i++) {
+    const x = i%width, y = Math.floor(i/width)
+    const r = Math.hypot(x%100-50,y%100-50)
+    pixels.set([Math.max(0,Math.min(255,(42-r)*20)),255*x/width,Math.abs(r-20)<2?255:0,Math.abs(r-42)<2?255:0],i*4)
+  }
+  return {pixels,width,height}
+}
+const path="/src/textures/generate.ts"; const {pixels,width,height}=location.search.includes('pattern')
+ ? (await import(/* @vite-ignore */path)).generate() : placeholder()
+const tex=new T.DataTexture(pixels,width,height)
+tex.flipY=true
+const mat=createCarveMaterial(tex)
+scene.add(new T.Mesh(new T.PlaneGeometry(3,2,512,512),mat))
+const state={progress:0,sketch:0,rough:0,deep:0,detail:0,polish:0}
+const light=mat.uniforms.uLightPos.value
+function render(){
+  updateCarveMaterial(mat,state,state.time)
+  renderer.render(scene,camera)
+}
+for(const [key,value] of Object.entries({...state,time:0,x:light.x,y:light.y,z:light.z})){
+  const label=document.createElement('label')
+  label.textContent=key
+  const slider=document.createElement('input')
+  Object.assign(slider,{id:key,type:'range',min:key.length===1?-4:0,max:key.length===1?4:key==='time'?10:1,step:.01,value})
+  slider.oninput=()=>{(key.length===1?light:state)[key]=+slider.value;render()}
+  label.append(slider)
+  document.querySelector('form').append(label)
+}
+state.time=0
+render()
+</script>
+</html>
+

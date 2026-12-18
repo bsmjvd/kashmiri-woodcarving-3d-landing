@@ -1,0 +1,201 @@
+{
+  "chrome": "158.0.8127.108",
+  "errors": [],
+  "screenshots": [
+    {
+      "name": "1440x900-000.png",
+      "chapter": 1,
+      "heading": "Carved in walnut. Kashmir.",
+      "scrollY": 0,
+      "webgl": true,
+      "touch": false
+    },
+    {
+      "name": "1440x900-015.png",
+      "chapter": 2,
+      "heading": "The wood",
+      "scrollY": 1013,
+      "webgl": true,
+      "touch": false
+    },
+    {
+      "name": "1440x900-030.png",
+      "chapter": 3,
+      "heading": "The design",
+      "scrollY": 2025,
+      "webgl": true,
+      "touch": false
+    },
+    {
+      "name": "1440x900-045.png",
+      "chapter": 4,
+      "heading": "Grounding",
+      "scrollY": 3038,
+      "webgl": true,
+      "touch": false
+    },
+    {
+      "name": "1440x900-065.png",
+      "chapter": 5,
+      "heading": "The undercut",
+      "scrollY": 4388,
+      "webgl": true,
+      "touch": false
+    },
+    {
+      "name": "1440x900-080.png",
+      "chapter": 6,
+      "heading": "Fine detail",
+      "scrollY": 5400,
+      "webgl": true,
+      "touch": false
+    },
+    {
+      "name": "1440x900-100.png",
+      "chapter": 7,
+      "heading": "The finish",
+      "scrollY": 6750,
+      "webgl": true,
+      "touch": false
+    },
+    {
+      "name": "390x844-000.png",
+      "chapter": 1,
+      "heading": "Carved in walnut. Kashmir.",
+      "scrollY": 0,
+      "webgl": true,
+      "touch": true
+    },
+    {
+      "name": "390x844-015.png",
+      "chapter": 2,
+      "heading": "The wood",
+      "scrollY": 950,
+      "webgl": true,
+      "touch": true
+    },
+    {
+      "name": "390x844-030.png",
+      "chapter": 3,
+      "heading": "The design",
+      "scrollY": 1899,
+      "webgl": true,
+      "touch": true
+    },
+    {
+      "name": "390x844-045.png",
+      "chapter": 4,
+      "heading": "Grounding",
+      "scrollY": 2849,
+      "webgl": true,
+      "touch": true
+    },
+    {
+      "name": "390x844-065.png",
+      "chapter": 5,
+      "heading": "The undercut",
+      "scrollY": 4115,
+      "webgl": true,
+      "touch": true
+    },
+    {
+      "name": "390x844-080.png",
+      "chapter": 6,
+      "heading": "Fine detail",
+      "scrollY": 5064,
+      "webgl": true,
+      "touch": true
+    },
+    {
+      "name": "390x844-100.png",
+      "chapter": 7,
+      "heading": "The finish",
+      "scrollY": 6330,
+      "webgl": true,
+      "touch": true
+    }
+  ],
+  "scroll": {
+    "gpu": "ANGLE (Intel, Intel(R) Graphics (0x00007DD1) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "max": 10800,
+    "finalY": 10800,
+    "durationMs": 6016.6,
+    "intervals": 361,
+    "fps": 60.000664827311105,
+    "worstIntervalMs": 17,
+    "p95IntervalMs": 16.800000000000182,
+    "longTasks": []
+  },
+  "contrast1440": {
+    "peak": 0.03813164979047376,
+    "ratios": {
+      "#home": 10.789764490773885,
+      "h1": 10.789764490773885,
+      "em": 6.3746746720517065,
+      "section .label": 6.3746746720517065,
+      "p": 8.111855933431103,
+      ".position": 6.421764074570358,
+      "#chapters": 10.789764490773885,
+      "#step": 10.789764490773885
+    }
+  },
+  "keys": {
+    "Home": 0,
+    "PageDown": 787,
+    "PageUp": 0,
+    "End": 6750
+  },
+  "contrast390": {
+    "peak": 0.04190535780909368,
+    "ratios": {
+      "#home": 10.346728069954631,
+      "h1": 10.346728069954631,
+      "em": 6.112925395410138,
+      "section .label": 6.112925395410138,
+      "p": 7.7787765949504735,
+      ".position": 6.158081269132288,
+      "#chapters": 10.346728069954631,
+      "#step": 10.346728069954631
+    }
+  },
+  "reduced": [
+    {
+      "src": "/panels/0.webp",
+      "canvas": false,
+      "decoded": 960,
+      "fade": "0.25s"
+    },
+    {
+      "src": "/panels/2.webp",
+      "canvas": false,
+      "decoded": 960,
+      "fade": "0.25s"
+    },
+    {
+      "src": "/panels/6.webp",
+      "canvas": false,
+      "decoded": 960,
+      "fade": "0.25s"
+    }
+  ],
+  "noWebGL": [
+    {
+      "src": "/panels/6.webp",
+      "canvas": false,
+      "decoded": 960,
+      "fade": "0.25s"
+    },
+    {
+      "src": "/panels/6.webp",
+      "canvas": false,
+      "decoded": 960,
+      "fade": "0.25s"
+    },
+    {
+      "src": "/panels/6.webp",
+      "canvas": false,
+      "decoded": 960,
+      "fade": "0.25s"
+    }
+  ]
+}
