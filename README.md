@@ -1,5 +1,7 @@
 # Naqsh
 
+**Live demo:** https://bsmjvd.github.io/kashmiri-woodcarving-3d-landing/
+
 Install with npm install and start with npm run dev. The production commands are npm run build and npm run preview. The landing page ships from dist at the site root. The former study URL redirects to the same page.
 
 Scroll or use the Chapters menu to move through seven stages. Move the pointer to change the lamp and tilt. Touch uses a drifting lamp. With reduced motion, each chapter dissolves to its own still. Without WebGL2 the page shows the finished carving alongside the story.
